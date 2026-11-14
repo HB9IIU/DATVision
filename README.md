@@ -9,6 +9,8 @@ bands, with spectrum, click-to-tune, video and sound in one application.
 It runs on a **Raspberry Pi with a touchscreen**, as a stand-alone receiver
 operated with a finger, and on **Windows**.
 
+DATVision uses the DVB-S/S2 receiver code from [OnAir](https://github.com/adswill/OnAir) in `core/` and `rust/`. The demodulation, decoding, and signal processing are the work of Kristijonas Adomaitis (adswill) and the OnAir contributors. I built the Raspberry Pi and Windows applications around that receiver, with integrated video playback, click-to-tune spectrum, and LAN streaming.
+
 <p align="center"><img src="assets/screenshots/pi-main.png" alt="DATVision on a Raspberry Pi touchscreen" width="720"></p>
 
 ## Features
@@ -68,7 +70,9 @@ See the [Windows guide](docs/windows.md).
 
 ## Credits
 
-- DVB-S/S2 decoder based on [OnAir](https://github.com/adswill/OnAir) by
+Copyright (C) 2026 Kristijonas Adomaitis and OnAir contributors
+
+
   Kristijonas Adomaitis (adswill)
 - LDPC decoder optimizations by Evariste Courjaud (F5OEO)
 - Additional DVB-S/S2 contributions by Arclamp
